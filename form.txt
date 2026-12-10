@@ -1,0 +1,20 @@
+Step 1: Votre identité
+Nom
+Prénom et nom
+Email
+exemple@domaine.com
+Téléphone
+par ex : +3375500000000
+Step 2: Adresse de livraison
+Adresse
+Code postal
+Pays
+Step 3: informations CB
+Type de carte bancaire
+VISA
+AmEx
+Mastercard
+N° de carte
+Code sécurité
+Nom du porteur
+Même nom que sur la carte
